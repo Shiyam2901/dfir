@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-primary text-gray-200 antialiased;
+  }
+}
+
+.neon-text {
+  text-shadow: 0 0 5px theme('colors.accent'), 0 0 10px theme('colors.accent');
+}
+.neon-border {
+  box-shadow: 0 0 5px theme('colors.accent');
+}
+
+.danger-text {
+  text-shadow: 0 0 5px theme('colors.danger'), 0 0 10px theme('colors.danger');
+}
+.danger-border {
+  box-shadow: 0 0 5px theme('colors.danger');
+}
+
+/* Custom scrollbar for logs */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: theme('colors.secondary'); 
+}
+::-webkit-scrollbar-thumb {
+  background: theme('colors.border'); 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: theme('colors.accent'); 
+}
